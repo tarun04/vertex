@@ -1,0 +1,6 @@
+{
+  "name": "Project Vertex",
+  "description": "A deterministic knowledge graph of code and documentation to solve AI context loss in large repositories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
